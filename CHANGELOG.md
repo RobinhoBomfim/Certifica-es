@@ -1,5 +1,13 @@
 # Histórico da base de conhecimento
 
+## 2026-12-30 — blueprint de engenharia e experiência
+
+- Escopo, jornada criativa, arquitetura conceitual e critérios de aceite do acervo público.
+- Protótipo HTML local com quatro telas, navegação, filtro e referência permanente para compartilhamento.
+- Blueprint visual registrado no Miro; sem alterações nos laboratórios e sem publicação de aplicação.
+- HTML, referências e sintaxe JavaScript verificados; homologação em navegador pendente.
+
+
 ## 2026-12-29 — complemento de acervo
 
 - Aprofundamento documental de agentes supervisionados, marketing, finanças e desenvolvimento de negócios.

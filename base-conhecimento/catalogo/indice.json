@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "purpose": "Organização, armazenagem e registro de conhecimento técnico",
   "entries": [
     {
@@ -211,6 +211,41 @@
       "path": "qa/roadmap-laboratorios.md",
       "area": "qa",
       "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "design-acervo-codigo-readme-md",
+      "path": "design/acervo-codigo/README.md",
+      "area": "design",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "design-acervo-codigo-escopo-md",
+      "path": "design/acervo-codigo/escopo.md",
+      "area": "design",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "design-acervo-codigo-jornada-md",
+      "path": "design/acervo-codigo/jornada.md",
+      "area": "design",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "design-acervo-codigo-criterios-de-aceite-md",
+      "path": "design/acervo-codigo/criterios-de-aceite.md",
+      "area": "design",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "design-acervo-codigo-prototipo-html",
+      "path": "design/acervo-codigo/prototipo.html",
+      "area": "design",
+      "tipo": "prototipo",
       "classificacao": "publico"
     }
   ]

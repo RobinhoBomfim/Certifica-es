@@ -20,6 +20,7 @@ Registro vivo de experiências, estudos, métodos e decisões técnicas em gest�
 | DevOps | [Versionamento e entrega](devops/versionamento-e-entrega.md) |
 | Segurança | [Privacidade, acesso e segredos](seguranca/privacidade.md) |
 | Experiência do usuário | [UX/UI e conteúdo](design/ux-ui-e-conteudo.md) |
+| Blueprint do acervo | [Engenharia de escopo, jornada e telas](design/acervo-codigo/README.md) |
 | Produto | [Discovery e roadmap](produto/discovery-e-roadmap.md) |
 | Comercial | [Vendas e CRM](negocios/vendas-e-crm.md) |
 | Marketing | [Growth e marketing](marketing/growth-e-marketing.md) |
