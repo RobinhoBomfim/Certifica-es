@@ -18,3 +18,11 @@ Mapa de escopos estudados, planejados ou realizados em experiências e protótip
 ## Delimitação
 
 Cada projeto começa com um briefing e uma definição de pronto. Funcionalidades não aprovadas, dados ausentes, custos, integrações de produção e contratos de terceiros ficam documentados como restrições. Nenhuma atividade de cliente é publicada sem revisão e permissão.
+
+## Escopos adicionais para estudo e validação
+
+- Agente supervisionado: triagem, resposta sugerida, handoff, avaliação e contingência.
+- Marketing/growth: pesquisa, planejamento editorial, jornadas de aquisição e indicadores sem prometer resultados.
+- Diagnóstico e desenvolvimento de negócios: organização de informações, cenários e premissas; não oferecer garantia de crédito.
+
+Esses escopos são categorias de documentação e requerem confirmação individual de experiência, competência e autorização antes de oferta comercial.
