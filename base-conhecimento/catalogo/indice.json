@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-29",
+  "purpose": "Organização, armazenagem e registro de conhecimento técnico",
+  "entries": [
+    {
+      "id": "trajetoria-competencias-md",
+      "path": "trajetoria/competencias.md",
+      "area": "trajetoria",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "catalogo-servicos-md",
+      "path": "catalogo/servicos.md",
+      "area": "catalogo",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "catalogo-projetos-md",
+      "path": "catalogo/projetos.md",
+      "area": "catalogo",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "tecnologia-mapa-tecnologias-md",
+      "path": "tecnologia/mapa-tecnologias.md",
+      "area": "tecnologia",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "engenharia-arquitetura-md",
+      "path": "engenharia/arquitetura.md",
+      "area": "engenharia",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "frontend-web-e-landing-pages-md",
+      "path": "frontend/web-e-landing-pages.md",
+      "area": "frontend",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "backend-saas-erp-md",
+      "path": "backend/saas-erp.md",
+      "area": "backend",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "automacao-integracoes-md",
+      "path": "automacao/integracoes.md",
+      "area": "automacao",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "dados-modelagem-e-metricas-md",
+      "path": "dados/modelagem-e-metricas.md",
+      "area": "dados",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "qa-estrategia-de-testes-md",
+      "path": "qa/estrategia-de-testes.md",
+      "area": "qa",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "devops-versionamento-e-entrega-md",
+      "path": "devops/versionamento-e-entrega.md",
+      "area": "devops",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "seguranca-privacidade-md",
+      "path": "seguranca/privacidade.md",
+      "area": "seguranca",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "design-ux-ui-e-conteudo-md",
+      "path": "design/ux-ui-e-conteudo.md",
+      "area": "design",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "produto-discovery-e-roadmap-md",
+      "path": "produto/discovery-e-roadmap.md",
+      "area": "produto",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "negocios-vendas-e-crm-md",
+      "path": "negocios/vendas-e-crm.md",
+      "area": "negocios",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "gestao-processos-e-operacoes-md",
+      "path": "gestao/processos-e-operacoes.md",
+      "area": "gestao",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "educacao-orientacao-e-aprendizagem-md",
+      "path": "educacao/orientacao-e-aprendizagem.md",
+      "area": "educacao",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "governanca-registro-e-arquivamento-md",
+      "path": "governanca/registro-e-arquivamento.md",
+      "area": "governanca",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "governanca-historico-e-evidencias-md",
+      "path": "governanca/historico-e-evidencias.md",
+      "area": "governanca",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "modelos-briefing-md",
+      "path": "modelos/briefing.md",
+      "area": "modelos",
+      "tipo": "modelo",
+      "classificacao": "publico"
+    },
+    {
+      "id": "modelos-dossie-tecnico-md",
+      "path": "modelos/dossie-tecnico.md",
+      "area": "modelos",
+      "tipo": "modelo",
+      "classificacao": "publico"
+    },
+    {
+      "id": "modelos-adr-md",
+      "path": "modelos/adr.md",
+      "area": "modelos",
+      "tipo": "modelo",
+      "classificacao": "publico"
+    },
+    {
+      "id": "modelos-pesquisa-md",
+      "path": "modelos/pesquisa.md",
+      "area": "modelos",
+      "tipo": "modelo",
+      "classificacao": "publico"
+    },
+    {
+      "id": "modelos-artefato-md",
+      "path": "modelos/artefato.md",
+      "area": "modelos",
+      "tipo": "modelo",
+      "classificacao": "publico"
+    },
+    {
+      "id": "modelos-matriz-testes-csv",
+      "path": "modelos/matriz-testes.csv",
+      "area": "modelos",
+      "tipo": "modelo",
+      "classificacao": "publico"
+    },
+    {
+      "id": "modelos-checklist-entrega-md",
+      "path": "modelos/checklist-entrega.md",
+      "area": "modelos",
+      "tipo": "modelo",
+      "classificacao": "publico"
+    }
+  ]
+}

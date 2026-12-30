@@ -1,6 +1,12 @@
-# Trilhas de estudo e laboratório de engenharia — Robinho Bomfim
+# Base de conhecimento, trilhas de estudo e laboratório — Robinho Bomfim
 
 Material público de consulta para quem está começando em tecnologia, gestão e desenvolvimento de software. Os exemplos são independentes, pedagógicos e usam dados fictícios: não são o código de produtos comerciais nem de clientes.
+
+## Acervo técnico e profissional
+
+Acesse o [índice da base de conhecimento](base-conhecimento/README.md): trajetória, serviços, categorias de projetos, linguagens, ferramentas, arquitetura, desenvolvimento, testes, pesquisa, processos, educação, modelos e governança de registro.
+
+A prioridade deste acervo é organização, estruturação, armazenagem e documentação. O [histórico de mudanças](CHANGELOG.md) registra a evolução sem duplicar fontes existentes.
 
 ## Frentes
 
@@ -31,4 +37,4 @@ Abra uma issue com o objetivo, contexto, passos para reproduzir e resultado espe
 
 ## Publicação e uso
 
-Este repositório é público para consulta. A licença de reutilização e redistribuição ainda será definida pelo mantenedor; não há cobrança automática por visualização, clone ou fork. Nenhum serviço pago ou licença comercial está contratado aqui. Não use os exemplos em produção sem revisar segurança, requisitos e autorização de uso.
+Este repositório é público para consulta e estudo. A licença de reutilização e redistribuição ainda será definida pelo mantenedor. Materiais privados mantêm seu destino e suas permissões. Não use os exemplos em produção sem revisar segurança, requisitos e autorização de uso.

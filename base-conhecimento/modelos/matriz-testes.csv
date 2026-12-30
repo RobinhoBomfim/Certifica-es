@@ -1,0 +1,6 @@
+id,projeto,versao,tipo,objetivo,precondicao,passos,resultado_esperado,resultado_observado,evidencia,status,data
+TEST-001,DEMO,,unitario,Validar entrada vazia,Fixture ficticia,Submeter entrada vazia,Erro controlado,,,planejado,
+TEST-002,DEMO,,integracao,Impedir duplicidade,Ambiente isolado,Repetir evento,Registro unico,,,planejado,
+TEST-003,DEMO,,seguranca,Impedir acesso fora do contexto,Identidades ficticias,Solicitar recurso nao autorizado,Acesso negado,,,planejado,
+TEST-004,DEMO,,interface,Verificar responsividade,Viewport 360px,Navegar fluxo principal,Sem corte ou sobreposicao,,,planejado,
+TEST-005,DEMO,,recuperacao,Verificar falha e retry,Integracao simulada,Simular erro temporario,Estado consistente,,,planejado,
