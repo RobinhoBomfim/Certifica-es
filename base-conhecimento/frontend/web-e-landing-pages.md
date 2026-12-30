@@ -27,3 +27,7 @@
 Catálogo → filtro/busca → seleção → revisão de itens e total → ação voluntária no canal permitido → confirmação real pelo operador. A vitrine não afirma que enviou mensagem ou reservou estoque se apenas montou o resumo. Valores finais e disponibilidade exigem validação.
 
 Veja [laboratório de carrinho](../../lab/javascript-commerce/) para regras em centavos e testes. Veja [integrações](../automacao/integracoes.md) para fronteiras externas.
+
+## Implementação didática da vitrine: extensão, não duplicação
+
+A camada visual pode consumir um catálogo fictício validado, usar as regras do laboratório existente, permitir adicionar/remover/editar quantidades e renderizar textos sem interpretar conteúdo externo como HTML. O resumo é prévia, não reserva nem confirmação de pedido. A ação de contato só é habilitada com canal aprovado; o fluxo didático deve simular a saída sem enviar mensagem. Trate valores em centavos; não mantenha duas fontes de catálogo divergentes.
