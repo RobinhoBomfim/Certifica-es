@@ -30,3 +30,5 @@ Método e rota; entidade responsável; autenticação e escopo; formato da entra
 Evento inválido; assinatura incorreta; evento duplicado; status desatualizado; entidade errada; erro temporário; revogação; retry; ausência de autorização. Use mocks e fixtures fictícias. Documente limites: simular um contrato não comprova uma integração real.
 
 A configuração de plataformas externas, disparos e tratamento de dados reais dependem de confirmação e autorização.
+
+Para um fluxo de triagem com IA, consulte [agentes supervisionados](agentes-ia.md). Para exercícios planejados de classificação e webhooks, veja [roadmap](../qa/roadmap-laboratorios.md).
