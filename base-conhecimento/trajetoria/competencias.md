@@ -23,3 +23,17 @@ Robinho Bomfim reúne experiência em atendimento, orientação educacional, ven
 5. Revisar, aprimorar e manter histórico no local canônico.
 
 Este documento não é currículo integral ou certificação formal. Não atribui resultados de empresas ou clientes, nem divulga informações institucionais internas. O desenvolvimento técnico permanece contínuo.
+
+## Classificação de competência e evidência
+
+Distinguir o nível de autonomia do tipo de evidência. Os níveis abaixo são um modelo de autoavaliação a preencher; não são classificação já atribuída ao mantenedor.
+
+| Nível | Critério |
+|---|---|
+| N0 — interesse | Tema identificado no backlog de aprendizagem |
+| N1 — estudo | Explica conceitos e registra fontes ou exercícios guiados |
+| N2 — prática | Implementa exercício ou protótipo com evidência e revisão |
+| N3 — autonomia | Executa escopo definido, valida limites e resolve falhas com evidência |
+| N4 — orientação | Ensina, revisa e sustenta decisões com prática demonstrável |
+
+Registre separadamente: experiência profissional declarada; estudo; protótipo; artefato implementado; teste executado; homologação; publicação. Uma certificação só é registrada como tal quando houver comprovação. Níveis finais dependem de validação do responsável.

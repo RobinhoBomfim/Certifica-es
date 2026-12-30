@@ -27,3 +27,12 @@ Instalar dependências conforme lockfile; executar formatação/lint; validar ti
 7. Documentar rollback, recuperação, changelog e pendências.
 
 Um ZIP de código deve ter origem e hash; quando houver histórico Git, prefira o histórico canônico ao empilhamento de versões zipadas. O repositório não é destino indiscriminado de fotos, dados de produção ou backups com segredos.
+
+## Trilha de infraestrutura e escalabilidade (a aprofundar)
+
+- VPS e Docker: desenho de ambientes isolados, imagem reproduzível, configuração de exemplo, observação de recursos e procedimento de restauração.
+- Filas e cache: definir idempotência, expiração, invalidação, ordenação, retentativas, fila de falhas e comportamento sob indisponibilidade.
+- Observabilidade: latência por cenário, taxa de erro, volume, limites, alertas e redução de dados em logs.
+- FinOps: estimar custos, estabelecer limite aprovado antes de provisionar e medir consumo; separar custo previsto de faturamento real.
+
+São tópicos de estudo e arquitetura, não infraestrutura provisionada nem teste de carga aprovado.

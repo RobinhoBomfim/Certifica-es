@@ -184,6 +184,34 @@
       "area": "modelos",
       "tipo": "modelo",
       "classificacao": "publico"
+    },
+    {
+      "id": "automacao-agentes-ia-md",
+      "path": "automacao/agentes-ia.md",
+      "area": "automacao",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "marketing-growth-e-marketing-md",
+      "path": "marketing/growth-e-marketing.md",
+      "area": "marketing",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "negocios-financas-e-empreendedorismo-md",
+      "path": "negocios/financas-e-empreendedorismo.md",
+      "area": "negocios",
+      "tipo": "guia",
+      "classificacao": "publico"
+    },
+    {
+      "id": "qa-roadmap-laboratorios-md",
+      "path": "qa/roadmap-laboratorios.md",
+      "area": "qa",
+      "tipo": "guia",
+      "classificacao": "publico"
     }
   ]
 }

@@ -14,13 +14,16 @@ Registro vivo de experiências, estudos, métodos e decisões técnicas em gest�
 | Front-end e páginas | [Web, landing pages e vitrines](frontend/web-e-landing-pages.md) |
 | Back-end e SaaS | [ERP, PDV e multiempresa](backend/saas-erp.md) |
 | Integrações | [APIs, webhooks e automação](automacao/integracoes.md) |
+| Inteligência artificial | [Agentes de IA e triagem supervisionada](automacao/agentes-ia.md) |
 | Bancos e indicadores | [Modelagem e métricas](dados/modelagem-e-metricas.md) |
-| Qualidade | [Estratégia de testes](qa/estrategia-de-testes.md) |
+| Qualidade | [Estratégia de testes](qa/estrategia-de-testes.md) · [Roadmap de laboratórios](qa/roadmap-laboratorios.md) |
 | DevOps | [Versionamento e entrega](devops/versionamento-e-entrega.md) |
 | Segurança | [Privacidade, acesso e segredos](seguranca/privacidade.md) |
 | Experiência do usuário | [UX/UI e conteúdo](design/ux-ui-e-conteudo.md) |
 | Produto | [Discovery e roadmap](produto/discovery-e-roadmap.md) |
 | Comercial | [Vendas e CRM](negocios/vendas-e-crm.md) |
+| Marketing | [Growth e marketing](marketing/growth-e-marketing.md) |
+| Finanças e negócios | [Finanças empresariais e empreendedorismo](negocios/financas-e-empreendedorismo.md) |
 | Processos | [Gestão e operações](gestao/processos-e-operacoes.md) |
 | Educação | [Orientação e aprendizagem](educacao/orientacao-e-aprendizagem.md) |
 | Registro | [Governança do acervo](governanca/registro-e-arquivamento.md) |

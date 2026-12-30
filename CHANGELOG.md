@@ -1,5 +1,12 @@
 # Histórico da base de conhecimento
 
+## 2026-12-29 — complemento de acervo
+
+- Aprofundamento documental de agentes supervisionados, marketing, finanças e desenvolvimento de negócios.
+- Complemento de temas de estudo em tecnologias, infraestrutura e classificação de competências.
+- Roadmap de laboratórios propostos; preservação dos quatro laboratórios já existentes.
+- Sem novos testes de código ou implantação; conceitos e exercícios planejados, com evidência ainda a registrar.
+
 ## 2026-12-29 — organização documental
 
 - Estrutura da base de conhecimento por áreas profissionais e tecnologias.
