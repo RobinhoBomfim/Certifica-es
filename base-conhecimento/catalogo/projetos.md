@@ -21,3 +21,11 @@ Cada projeto real deve possuir ID estável, repositório canônico, registro de 
 Modelos: [dossiê](../modelos/dossie-tecnico.md), [registro de artefato](../modelos/artefato.md) e [governança](../governanca/registro-e-arquivamento.md).
 
 A lista é atualizada com as fontes recuperadas e o contexto profissional disponível. Conversas e arquivos antigos que não puderam ser recuperados integralmente não são representados como completos.
+
+## Complemento de categoria
+
+| Identificador | Categoria | Elementos técnicos e funcionais | Estado da documentação |
+|---|---|---|---|
+| PRJ-010 | Agente de primeiro atendimento | Intenção, resposta sugerida, qualificação, regras e encaminhamento humano | Blueprint genérico; sem integração real confirmada |
+
+Veja [blueprint de agentes](../automacao/agentes-ia.md). Não criar novo repositório para um estudo já registrado.
