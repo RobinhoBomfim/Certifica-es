@@ -25,3 +25,18 @@ Não é uma lista de certificações ou de sistemas homologados. Separa tecnolog
 ## Percurso sugerido
 
 Lógica e HTML/CSS → JavaScript → Git e testes → modelagem SQL → TypeScript e componentes → APIs e segurança → integração e CI → arquitetura e documentação. Combine com escopos de gestão e produto. Registre cada experimento e teste antes de marcar como comprovado.
+
+## Complemento: tecnologias e ferramentas mencionadas para estudo
+
+| Tema | Aplicação candidata | Estado conservador |
+|---|---|---|
+| Next.js / SSR | Renderização e consistência de estado cliente/servidor | Registrado em percurso de projeto próprio; aprofundar |
+| Jest | Testes de unidades e regressão | Registrado em percurso de projeto próprio |
+| Docker / VPS | Ambientes, infraestrutura e recuperação | Estudo / experiência a confirmar por evidência |
+| Filas, cache e observabilidade | Resiliência, processamento e medição | Arquitetura e estudo |
+| n8n, RAG, bancos vetoriais | Integração, agentes e recuperação de conhecimento | Estudo/blueprint; sem implantação confirmada |
+| Lovable, ferramentas assistidas por IA | Prototipagem e apoio à implementação | Uso em projeto documentado; não equivale a domínio de toda a stack |
+| Notion, draw.io, Docs, Canva | Organização, diagramas, documentação, identidade e conteúdo | Familiaridade/uso registrado ou a confirmar por artefato |
+| Meta Ads / Google Ads | Aprendizagem de canais de aquisição e mensuração | Estudo; campanhas e resultados a confirmar |
+
+Evidência sugerida: link de código ou artefato autorizado, comando e resultado de teste, decisão registrada, ou experiência descrita e verificável. Usar classificação de domínio conforme [trajetória](../trajetoria/competencias.md).
